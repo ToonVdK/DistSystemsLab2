@@ -5,7 +5,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class DistSysLab2Application {
-
     public static void main(String[] args) {
         SpringApplication.run(DistSysLab2Application.class, args);
     }
